@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BarberiaElHuesos" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.BarberiaElHuesos" parent="Base.Theme.BarberiaElHuesos" />
+
+    <style name="BottomNavText">
+        <item name="android:textSize">10sp</item>
+    </style>
+</resources>

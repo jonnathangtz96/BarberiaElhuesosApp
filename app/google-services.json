@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570612041422",
+    "project_id": "barberia-el-huesos",
+    "storage_bucket": "barberia-el-huesos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570612041422:android:77958b96d06b762fd0b29f",
+        "android_client_info": {
+          "package_name": "com.gtdigital.barberiahuesos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRdTidXC5HzBRoeIx_EgxeMtOPVD75UIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
